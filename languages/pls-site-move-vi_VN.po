@@ -1,0 +1,563 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PLS Site Move 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02\n"
+"PO-Revision-Date: 2026-06-02\n"
+"Last-Translator: Pha Le Solution <contact@phalesolution.com>\n"
+"Language-Team: Vietnamese\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "+ Add replacement"
+msgstr "+ Thêm thay thế"
+
+msgid "Activity Log"
+msgstr "Nhật ký hoạt động"
+
+msgid "Analysis"
+msgstr "Phân tích"
+
+msgid "Analyze Site"
+msgstr "Phân tích trang web"
+
+msgid "Analyzing your site…"
+msgstr "Đang phân tích trang web của bạn…"
+
+msgid "Archive extracted"
+msgstr "Đã giải nén bản sao lưu"
+
+msgid "Archive file is empty (0 bytes). The upload failed — please try again."
+msgstr "Tệp bản sao lưu rỗng (0 bytes). Tải lên thất bại — vui lòng thử lại."
+
+msgid "Archive file not found."
+msgstr "Không tìm thấy tệp bản sao lưu."
+
+msgid "Archive is missing database.sql — may be corrupted or wrong format."
+msgstr "Bản sao lưu thiếu database.sql — có thể bị hỏng hoặc sai định dạng."
+
+msgid "Archive located"
+msgstr "Đã tìm thấy bản sao lưu"
+
+msgid "Archive not found. The upload may have expired — please try again."
+msgstr "Không tìm thấy bản sao lưu. Tải lên có thể đã hết hạn — vui lòng thử lại."
+
+msgid "Archive ready"
+msgstr "Bản sao lưu đã sẵn sàng"
+
+msgid "Audit log of all migrations and exports"
+msgstr "Nhật ký tất cả các lần di chuyển và xuất"
+
+msgid "Back"
+msgstr "Quay lại"
+
+msgid "Backup"
+msgstr "Sao lưu"
+
+msgid "Backup deleted"
+msgstr "Đã xóa bản sao lưu"
+
+msgid "Backups"
+msgstr "Sao lưu"
+
+msgid "Built-in"
+msgstr "Tích hợp sẵn"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Cannot write database file. Check storage directory permissions."
+msgstr "Không thể ghi tệp cơ sở dữ liệu. Kiểm tra quyền thư mục lưu trữ."
+
+msgid "Checksum computed"
+msgstr "Đã tính checksum"
+
+msgid "Clear All"
+msgstr "Xóa tất cả"
+
+msgid "Compressing archive…"
+msgstr "Đang nén bản sao lưu…"
+
+msgid "Configuration ready"
+msgstr "Cấu hình sẵn sàng"
+
+msgid "Configure"
+msgstr "Cấu hình"
+
+msgid "Confirm"
+msgstr "Xác nhận"
+
+msgid "Connect"
+msgstr "Kết nối"
+
+msgid "Connect to Target Site"
+msgstr "Kết nối đến trang đích"
+
+msgid "Connected"
+msgstr "Đã kết nối"
+
+msgid "Contact:"
+msgstr "Liên hệ:"
+
+msgid "Content files ready"
+msgstr "Tệp nội dung đã sẵn sàng"
+
+msgid "Continue to Configure"
+msgstr "Tiếp tục cấu hình"
+
+msgid "Copied to clipboard"
+msgstr "Đã sao chép vào clipboard"
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Copying media files…"
+msgstr "Đang sao chép tệp media…"
+
+msgid "Create a <strong>.plsres</strong> archive of your site"
+msgstr "Tạo bản sao lưu <strong>.plsres</strong> cho trang web của bạn"
+
+msgid "Database"
+msgstr "Cơ sở dữ liệu"
+
+msgid "Database Only"
+msgstr "Chỉ cơ sở dữ liệu"
+
+msgid "Database exported"
+msgstr "Đã xuất cơ sở dữ liệu"
+
+msgid "Database file not found in archive."
+msgstr "Không tìm thấy tệp cơ sở dữ liệu trong bản sao lưu."
+
+msgid "Database imported"
+msgstr "Đã nhập cơ sở dữ liệu"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Delete all history entries?"
+msgstr "Xóa tất cả lịch sử?"
+
+msgid "Delete this backup?"
+msgstr "Xóa bản sao lưu này?"
+
+msgid "Delete this history entry?"
+msgstr "Xóa mục lịch sử này?"
+
+msgid "Disk free / total"
+msgstr "Ổ đĩa trống / tổng"
+
+msgid "Do not close this window"
+msgstr "Không đóng cửa sổ này"
+
+msgid "Done"
+msgstr "Hoàn tất"
+
+msgid "Download"
+msgstr "Tải xuống"
+
+msgid "Download .plsres"
+msgstr "Tải xuống .plsres"
+
+msgid "Download full log"
+msgstr "Tải xuống nhật ký đầy đủ"
+
+msgid "Drop your .plsres or .wpress file here"
+msgstr "Kéo thả tệp .plsres hoặc .wpress vào đây"
+
+msgid "Entry deleted"
+msgstr "Đã xóa mục"
+
+msgid "Error"
+msgstr "Lỗi"
+
+msgid "Estimated archive size"
+msgstr "Kích thước bản sao ước tính"
+
+msgid "Exclude post revisions"
+msgstr "Bỏ qua phiên bản bài viết"
+
+msgid "Exclude spam comments"
+msgstr "Bỏ qua bình luận spam"
+
+msgid "Export"
+msgstr "Xuất"
+
+msgid "Export Complete!"
+msgstr "Xuất hoàn tất!"
+
+msgid "Export complete!"
+msgstr "Xuất hoàn tất!"
+
+msgid "Export file not found."
+msgstr "Không tìm thấy tệp xuất."
+
+msgid "Exporting database…"
+msgstr "Đang xuất cơ sở dữ liệu…"
+
+msgid "Exporting…"
+msgstr "Đang xuất…"
+
+msgid "Extracting archive…"
+msgstr "Đang giải nén bản sao lưu…"
+
+msgid "Failed to create archive."
+msgstr "Không thể tạo bản sao lưu."
+
+msgid "Files restored"
+msgstr "Đã khôi phục tệp"
+
+msgid "Find it in target site: PLS Site Move → Settings → Secret Key"
+msgstr "Tìm trong trang đích: PLS Site Move → Cài đặt → Khóa bí mật"
+
+msgid "Free Disk Space"
+msgstr "Dung lượng ổ đĩa trống"
+
+msgid "Full Backup"
+msgstr "Sao lưu toàn bộ"
+
+msgid "Full backup"
+msgstr "Sao lưu toàn bộ"
+
+msgid "General"
+msgstr "Chung"
+
+msgid "Handshake failed. Check URL and secret key."
+msgstr "Kết nối thất bại. Kiểm tra URL và khóa bí mật."
+
+msgid "History"
+msgstr "Lịch sử"
+
+msgid "History cleared"
+msgstr "Đã xóa lịch sử"
+
+msgid "Import"
+msgstr "Nhập"
+
+msgid "Import Another"
+msgstr "Nhập tệp khác"
+
+msgid "Import Complete!"
+msgstr "Nhập hoàn tất!"
+
+msgid "Import complete!"
+msgstr "Nhập hoàn tất!"
+
+msgid "Importing database…"
+msgstr "Đang nhập cơ sở dữ liệu…"
+
+msgid "Importing will overwrite your current site database and files. Make a backup first."
+msgstr "Nhập sẽ ghi đè cơ sở dữ liệu và tệp của trang web hiện tại. Hãy sao lưu trước."
+
+msgid "Importing…"
+msgstr "Đang nhập…"
+
+msgid "Include"
+msgstr "Bao gồm"
+
+msgid "Incremental export"
+msgstr "Xuất tăng dần"
+
+msgid "Lightweight (no media)"
+msgstr "Nhẹ (không có media)"
+
+msgid "Loading…"
+msgstr "Đang tải…"
+
+msgid "Manage your .plsres archives"
+msgstr "Quản lý các bản sao lưu .plsres"
+
+msgid "Max Execution Time"
+msgstr "Thời gian thực thi tối đa"
+
+msgid "Max backups to keep"
+msgstr "Số bản sao lưu tối đa"
+
+msgid "Max execution time"
+msgstr "Thời gian thực thi tối đa"
+
+msgid "Media"
+msgstr "Media"
+
+msgid "Media Only"
+msgstr "Chỉ media"
+
+msgid "Media files"
+msgstr "Tệp media"
+
+msgid "Media files ready"
+msgstr "Tệp media đã sẵn sàng"
+
+msgid "Migrate"
+msgstr "Di chuyển"
+
+msgid "Migrating…"
+msgstr "Đang di chuyển…"
+
+msgid "Migration Complete!"
+msgstr "Di chuyển hoàn tất!"
+
+msgid "Migration complete!"
+msgstr "Di chuyển hoàn tất!"
+
+msgid "Must-use plugins"
+msgstr "Plugin bắt buộc"
+
+msgid "Modern WordPress site migration — export, import, and direct push/pull between sites with real-time progress and pre-export analysis."
+msgstr "Di chuyển website WordPress hiện đại — xuất, nhập và đẩy/kéo trực tiếp giữa các website với tiến trình thời gian thực và phân tích trước khi xuất."
+
+msgid "MySQL / MariaDB"
+msgstr "MySQL / MariaDB"
+
+msgid "New Export"
+msgstr "Xuất mới"
+
+msgid "New Migration"
+msgstr "Di chuyển mới"
+
+msgid "Next →"
+msgstr "Tiếp →"
+
+msgid "No URL replacement needed"
+msgstr "Không cần thay thế URL"
+
+msgid "No backups yet. Create one from the Export tab."
+msgstr "Chưa có bản sao lưu. Hãy tạo một bản từ tab Xuất."
+
+msgid "No file uploaded."
+msgstr "Không có tệp được tải lên."
+
+msgid "No history yet."
+msgstr "Chưa có lịch sử."
+
+msgid "Notification email"
+msgstr "Email thông báo"
+
+msgid "Older backups are deleted automatically."
+msgstr "Bản sao lưu cũ sẽ tự động bị xóa."
+
+msgid "Only export changes since last export"
+msgstr "Chỉ xuất các thay đổi kể từ lần xuất cuối"
+
+msgid "PHP"
+msgstr "PHP"
+
+msgid "PHP Version"
+msgstr "Phiên bản PHP"
+
+msgid "PHP memory limit"
+msgstr "Giới hạn bộ nhớ PHP"
+
+msgid "Paste the secret key from target site"
+msgstr "Dán khóa bí mật từ trang đích"
+
+msgid "Plugin configuration"
+msgstr "Cấu hình plugin"
+
+msgid "Plugin version"
+msgstr "Phiên bản plugin"
+
+msgid "Plugins"
+msgstr "Plugin"
+
+msgid "Posts"
+msgstr "Bài viết"
+
+msgid "Pre-flight Results"
+msgstr "Kết quả kiểm tra trước"
+
+msgid "Preparing archive…"
+msgstr "Đang chuẩn bị bản sao lưu…"
+
+msgid "Preparing export…"
+msgstr "Đang chuẩn bị xuất…"
+
+msgid "Push this site directly to another WordPress installation"
+msgstr "Đẩy trang web này đến một cài đặt WordPress khác"
+
+msgid "Push to Target"
+msgstr "Đẩy đến trang đích"
+
+msgid "Pushing to target site…"
+msgstr "Đang đẩy đến trang đích…"
+
+msgid "Quick Profiles"
+msgstr "Cấu hình nhanh"
+
+msgid "REST API URL"
+msgstr "URL REST API"
+
+msgid "Reduces DB size significantly"
+msgstr "Giảm đáng kể kích thước CSDL"
+
+msgid "Replace URLs in the database during export. Handles PHP serialized data safely."
+msgstr "Thay thế URL trong cơ sở dữ liệu khi xuất. Xử lý an toàn dữ liệu PHP serialize."
+
+msgid "Replace with"
+msgstr "Thay thế bằng"
+
+msgid "Replacing URLs…"
+msgstr "Đang thay thế URL…"
+
+msgid "Restore from a <strong>.plsres</strong> or <strong>.wpress</strong> archive"
+msgstr "Khôi phục từ bản sao lưu <strong>.plsres</strong> hoặc <strong>.wpress</strong>"
+
+msgid "Restoring files…"
+msgstr "Đang khôi phục tệp…"
+
+msgid "Rotate"
+msgstr "Làm mới khóa"
+
+msgid "Rotate secret key? Existing direct migration connections will stop working."
+msgstr "Làm mới khóa bí mật? Các kết nối di chuyển trực tiếp hiện tại sẽ không còn hoạt động."
+
+msgid "Run Pre-flight Checks"
+msgstr "Chạy kiểm tra trước khi chuyển"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Save Settings"
+msgstr "Lưu cài đặt"
+
+msgid "Search (e.g. https://old-site.com)"
+msgstr "Tìm kiếm (vd: https://old-site.com)"
+
+msgid "Secret Key"
+msgstr "Khóa bí mật"
+
+msgid "Secret key"
+msgstr "Khóa bí mật"
+
+msgid "Secret key rotated"
+msgstr "Đã làm mới khóa bí mật"
+
+msgid "Server"
+msgstr "Máy chủ"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Settings saved"
+msgstr "Đã lưu cài đặt"
+
+msgid "PLS Site Move"
+msgstr "PLS Site Move"
+
+msgid "Site Overview"
+msgstr "Tổng quan trang web"
+
+msgid "Site options updated"
+msgstr "Đã cập nhật tùy chọn trang web"
+
+msgid "Site pushed to"
+msgstr "Trang web đã chuyển đến"
+
+msgid "Start Export"
+msgstr "Bắt đầu xuất"
+
+msgid "Start Import"
+msgstr "Bắt đầu nhập"
+
+msgid "Starting migration…"
+msgstr "Đang bắt đầu di chuyển…"
+
+msgid "Success"
+msgstr "Thành công"
+
+msgid "System Info"
+msgstr "Thông tin hệ thống"
+
+msgid "Target site URL"
+msgstr "URL trang đích"
+
+msgid "Themes"
+msgstr "Giao diện"
+
+msgid "Transferring…"
+msgstr "Đang chuyển dữ liệu…"
+
+msgid "URL Replacements"
+msgstr "Thay thế URL"
+
+msgid "URL and secret key are required."
+msgstr "URL và khóa bí mật là bắt buộc."
+
+msgid "URLs replaced"
+msgstr "Đã thay thế URL"
+
+msgid "Updating site options…"
+msgstr "Đang cập nhật tùy chọn trang web…"
+
+msgid "Upload failed"
+msgstr "Tải lên thất bại"
+
+msgid "Uploading…"
+msgstr "Đang tải lên…"
+
+msgid "Uploads path"
+msgstr "Đường dẫn uploads"
+
+msgid "Used to authenticate direct site-to-site migrations. Share this key only with trusted sources."
+msgstr "Dùng để xác thực di chuyển trực tiếp giữa các trang. Chỉ chia sẻ khóa này với nguồn tin cậy."
+
+msgid "Users"
+msgstr "Người dùng"
+
+msgid "Validating archive…"
+msgstr "Đang kiểm tra bản sao lưu…"
+
+msgid "Loading PLS Site Move…"
+msgstr "Đang tải PLS Site Move…"
+
+msgid "WP memory limit"
+msgstr "Giới hạn bộ nhớ WP"
+
+msgid "Waiting for log entries…"
+msgstr "Đang chờ nhật ký…"
+
+msgid "Warning"
+msgstr "Cảnh báo"
+
+msgid "Warnings"
+msgstr "Cảnh báo"
+
+msgid "WordPress"
+msgstr "WordPress"
+
+msgid "Working…"
+msgstr "Đang xử lý…"
+
+msgid "Your site has been restored successfully."
+msgstr "Trang web của bạn đã được khôi phục thành công."
+
+msgid "ZipArchive Extension"
+msgstr "Extension ZipArchive"
+
+msgid "by Pha Le Solution - phalesolution.com"
+msgstr "by Pha Le Solution - phalesolution.com"
+
+msgid "chunks"
+msgstr "phần"
+
+msgid "max_input_vars"
+msgstr "max_input_vars"
+
+msgid "or click to browse"
+msgstr "hoặc nhấp để chọn tệp"
+
+msgid "or click to browse — any size supported"
+msgstr "hoặc nhấp để chọn tệp — hỗ trợ mọi kích thước"
+
+msgid "post_max_size"
+msgstr "post_max_size"
+
+msgid "upload_max_filesize"
+msgstr "upload_max_filesize"
+
+msgid "← Prev"
+msgstr "← Trước"
+

@@ -1,0 +1,22 @@
+# Internal technical docs & planning (not for distribution)
+/docs/
+/BAO-CAO-REVIEW.md
+/PLAN-CHINH-SUA.md
+
+# Internal dev tests
+/tests/
+
+# Claude Code internal
+/.claude/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+# Plugin runtime storage (created at runtime in wp-content)
+/storage/*.plsres
+/storage/*.meta.json
+/storage/logs/
